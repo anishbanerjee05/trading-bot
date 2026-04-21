@@ -1,0 +1,13 @@
+2026-04-22 02:12:36 | INFO     | Placing MARKET BUY | BTCUSDT | Qty: 0.001
+2026-04-22 02:12:36 | DEBUG    | POST /fapi/v1/order | Params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1776804156837}
+2026-04-22 02:12:37 | DEBUG    | Response [200]: {"orderId":13058908690,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"nVeOVy8m8fxRJ3UPgXzynF","price":"0.00","avgPrice":"0.00","origQty":"0.0010","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime":1776804158151}
+2026-04-22 02:12:37 | INFO     | Order placed | OrderId: 13058908690 | Status: NEW
+2026-04-22 02:12:58 | INFO     | Placing LIMIT SELL | BTCUSDT | Qty: 0.001 | Price: 50000.0
+2026-04-22 02:12:58 | DEBUG    | POST /fapi/v1/order | Params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 50000.0, 'timeInForce': 'GTC', 'timestamp': 1776804178860}
+2026-04-22 02:12:59 | DEBUG    | Response [400]: {"code":-4024,"msg":"Limit price can't be lower than 71863.70."}
+2026-04-22 02:12:59 | ERROR    | HTTP Error: 400 Client Error: Bad Request for url: https://demo-fapi.binance.com/fapi/v1/order | Response: {"code":-4024,"msg":"Limit price can't be lower than 71863.70."}
+2026-04-22 02:12:59 | ERROR    | Order failed: 400 Client Error: Bad Request for url: https://demo-fapi.binance.com/fapi/v1/order
+2026-04-22 02:13:37 | INFO     | Placing LIMIT SELL | BTCUSDT | Qty: 0.001 | Price: 72000.0
+2026-04-22 02:13:37 | DEBUG    | POST /fapi/v1/order | Params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 72000.0, 'timeInForce': 'GTC', 'timestamp': 1776804217679}
+2026-04-22 02:13:38 | DEBUG    | Response [200]: {"orderId":13058911252,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"dAJRU9bMdBlOsbPd6c6DcK","price":"72000.00","avgPrice":"0.00","origQty":"0.0010","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime":1776804219048}
+2026-04-22 02:13:38 | INFO     | Order placed | OrderId: 13058911252 | Status: NEW
